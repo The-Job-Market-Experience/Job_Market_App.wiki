@@ -1,0 +1,1 @@
+as required i will be using web scraping with beautiful soup to access data, but indeed.com provides an API as well, so it might be worth checking that out
